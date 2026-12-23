@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DailyFlow - Smart Planner</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- WELCOME PAGE -->
+    <section id="welcome-screen">
+
+        <div class="welcome-content">
+            <div class="welcome-logo">
+                <h1>🌷 DailyFlow</h1>
+                <p>Your smart daily planner</p>
+            </div>
+            
+
+            <h2>HELLOO 💗</h2>
+
+            <p>A little space to organize your day.</p>
+
+            <button id="start-app">
+                Let's get started →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <aside class="sidebar">
+
+    <div id="home-logo" onclick="goToWelcome()">
+        <h1>🌷 DailyFlow</h1>
+        <p>Your smart daily planner</p>
+    </div>
+        
+    
+        
+
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#availability">My Availability</a>
+            <a href="#tasks">My Tasks</a>
+            <a href="#schedule">Smart Schedule</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header id="dashboard">
+            <h2>Good morning! ☀️</h2>
+            <p>Let's organize your day.</p>
+        </header>
+
+        <section class="summary">
+
+            <div class="card">
+                <h3 id="total-tasks">0</h3>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="card">
+                <h3 id="completed-tasks">0</h3>
+                <p>Completed</p>
+            </div>
+
+            <div class="card">
+                <h3 id="progress">0%</h3>
+                <p>Daily Progress</p>
+            </div>
+
+        </section>
+
+        <section id="availability" class="panel">
+
+            <h2>My Availability</h2>
+            <label>Select Planning Date</label>
+
+            <input type="date" id="plan-date">
+
+            <label>Start Time</label>
+            <input type="time" id="start-time" value="08:00">
+
+            <label>End Time</label>
+            <input type="time" id="end-time" value="18:00">
+
+        </section>
+
+        <section id="tasks" class="panel">
+
+            <h2>Add a New Task</h2>
+
+            <form id="task-form">
+
+                <input type="text" id="task-name"
+                    placeholder="Enter your task..." required>
+
+                <label>Category</label>
+                <select id="category">
+                    <option>Study</option>
+                    <option>Personal</option>
+                    <option>Work</option>
+                    <option>Health</option>
+                    <option>Other</option>
+                </select>
+
+                <label>Duration (minutes)</label>
+                <input type="number" id="duration"
+                    min="1" required>
+
+                <label>Priority</label>
+                <select id="priority">
+                    <option value="High">High</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Low">Low</option>
+                </select>
+
+                <label>Urgency</label>
+                <select id="urgency">
+                    <option value="Urgent">Urgent</option>
+                    <option value="Not urgent">Not urgent</option>
+                </select>
+
+                <label>Deadline</label>
+                <input type="date" id="deadline">
+
+                <button type="submit">+ Add Task</button>
+
+            </form>
+
+        </section>
+
+        
+        <section id="priority-list" class="panel">
+
+            <h2>My Tasks Overview 🌷</h2>
+
+            <div class="task-group">
+                <h3>✅ Accomplished Tasks</h3>
+                <div id="completed-list"></div>
+                </div>
+
+            <div class="task-group">
+                <h3>❌ Not Accomplished Tasks</h3>
+                <div id="pending-list"></div>
+                </div>
+
+        </section>
+
+        <section id="schedule" class="panel">
+            <h2>My Smart Schedule</h2>
+            <button id="generate-plan">Generate My Plan</button>
+            <div id="schedule-list"></div>
+        </section>
+
+    </main>
+
+    <script src="js/tasks.js"></script>
+    <script src="js/planner.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+
+
+</html>

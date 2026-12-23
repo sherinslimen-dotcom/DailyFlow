@@ -1,0 +1,285 @@
+/* GENERAL SETTINGS */
+* {
+
+    margin : 0;
+    padding : 0;
+    box-sizing : border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #FFF9F5;
+    color: #6B5B73;
+    display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: #EEE6F5;
+    padding: 30px 20px;
+    position: fixed;
+}
+
+.sidebar h1 {
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+
+.sidebar p {
+    color: #95869D;
+    margin-bottom: 35px;
+}
+
+nav a {
+    display: block;
+    text-decoration: none;
+    color: #6B5B73;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #F8DFE7;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    margin-left: 250px;
+    padding: 40px;
+    width: calc(100% - 250px);
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+/* SUMMARY CARDS */
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 4px 15px #E9DFE7;
+}
+
+.card h3 {
+    font-size: 28px;
+    color: #B17C9B;
+    margin-bottom: 8px;
+}
+
+/* PANELS */
+.panel {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px #E9DFE7;
+}
+
+.panel h2 {
+    margin-bottom: 20px;
+}
+
+/* FORM */
+label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: 600;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #E6DCE8;
+    border-radius: 10px;
+    background: #FFFAFD;
+    color: #6B5B73;
+    font-size: 14px;
+}
+
+/* BUTTONS */
+button {
+    border: none;
+    padding: 13px 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    background: #D9B5CA;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #BD91AD;
+}
+
+/* TASKS */
+.task-item, .schedule-item {
+    background: #FAF4F8;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.task-item h3 {
+    margin-bottom: 8px;
+}
+
+.task-item p, .schedule-item p {
+    margin: 5px 0;
+}
+
+.complete {
+    opacity: 0.6;
+    text-decoration: line-through;
+}
+
+.delete-btn {
+    background: #D995A4;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 750px) {
+
+    body {
+        display: block;
+    }
+
+    .sidebar {
+        position: static;
+        width: 100%;
+        min-height: auto;
+    }
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .summary {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* WELCOME PAGE */
+
+#welcome-screen {
+    min-height: 100vh;
+    width: 100%;
+    background: #F2EAF5;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.welcome-content {
+    padding: 30px;
+}
+
+.welcome-content h1 {
+    font-size: 42px;
+    color: #856B89;
+    margin-bottom: 35px;
+}
+
+.welcome-content h2 {
+    font-size: 55px;
+    color: #B17C9B;
+    margin-bottom: 15px;
+}
+
+.welcome-content p {
+    font-size: 17px;
+    color: #95869D;
+    margin-bottom: 30px;
+}
+
+.welcome-content button {
+    padding: 16px 30px;
+    font-size: 16px;
+    border-radius: 25px;
+}
+
+/* Hide the application at first */
+
+.sidebar,
+.main-content {
+    display: none;
+}
+#home-logo {
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+#home-logo:hover {
+    transform: scale(1.03);
+}
+#home-logo {
+    cursor: pointer;
+}
+
+#home-logo:hover {
+    opacity: 0.8;
+}
+
+/* TASK GROUPS */
+
+.task-group {
+    margin-top: 25px;
+}
+
+.task-group h3 {
+    margin-bottom: 15px;
+    color: #96758F;
+}
+
+.task-item {
+    background: #FAF4F8;
+    padding: 18px;
+    border-radius: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #F0E5EF;
+}
+
+.task-item summary {
+    font-weight: bold;
+    color: #80677E;
+    padding: 5px;
+}
+
+.task-details {
+    padding: 15px 5px 5px;
+    border-top: 1px solid #E9DFE7;
+    margin-top: 15px;
+}
+
+.task-details p {
+    margin: 12px 0;
+    font-size: 14px;
+}
+
+.task-details button {
+    margin-right: 10px;
+}
